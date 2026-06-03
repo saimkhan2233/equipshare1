@@ -1,0 +1,6 @@
+{
+  "name": "EquipShare",
+  "description": "A cyberpunk-minimalist P2P micro-leasing marketplace for tech and gaming gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
